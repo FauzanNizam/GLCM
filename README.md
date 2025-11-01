@@ -1,0 +1,2 @@
+# GLCM
+berkaitan dengan glcm
